@@ -4,8 +4,6 @@ Este documento foi criado para você estudar o projeto e, no futuro, ser capaz d
 
 A ideia é ligar cada pedaço do código a um conceito de QA. Não é apenas um tutorial de Playwright: é um guia de raciocínio de testes.
 
----
-
 ## Sumário
 
 1. [Como estudar este projeto](#1-como-estudar-este-projeto)
@@ -27,8 +25,6 @@ A ideia é ligar cada pedaço do código a um conceito de QA. Não é apenas um 
 17. [Exercícios propostos](#17-exercícios-propostos)
 18. [Como explicar este projeto em uma entrevista](#18-como-explicar-este-projeto-em-uma-entrevista)
 
----
-
 ## 1. Como estudar este projeto
 
 Uma boa ordem de estudo:
@@ -45,8 +41,6 @@ Uma boa ordem de estudo:
 10. Refaça um teste do zero sem olhar o original.
 
 Dica: não tente memorizar código. Entenda **por que** cada decisão existe.
-
----
 
 ## 2. Conceitos fundamentais de QA aplicados
 
@@ -121,8 +115,6 @@ Priorização combina:
 - **probabilidade**: quão fácil é acontecer;
 - **visibilidade**: quão perceptível é.
 
----
-
 ## 3. Anatomia do projeto
 
 ### `app/`
@@ -160,8 +152,6 @@ Contém o “cérebro” do projeto:
 - matriz;
 - bugs;
 - guia de estudo.
-
----
 
 ## 4. Playwright: configuração e projetos
 
@@ -246,8 +236,6 @@ projects: [
 
 Cada projeto é uma combinação de navegador + configuração de dispositivo. O mesmo teste roda em todos, sem duplicar código.
 
----
-
 ## 5. Page Object Model
 
 Page Object Model (POM) é um padrão que separa:
@@ -297,8 +285,6 @@ page.locator('.card').filter({ has: page.locator('.itemName', { hasText: name })
 
 `filter({ has: ... })` é muito útil para encontrar um elemento pai pelo texto de um filho.
 
----
-
 ## 6. Fixtures e dados de teste
 
 `tests/fixtures/test-data.ts` contém:
@@ -323,8 +309,6 @@ R$ 10,00
 ```
 
 O espaço depois de `R$` é um **non-breaking space** (`U+00A0`), não um espaço comum. Por isso usamos `\u00a0` nas expectativas.
-
----
 
 ## 7. Testes smoke
 
@@ -351,8 +335,6 @@ Adiciona um item e confere:
 ### Por que smoke é importante?
 
 Porque se o smoke falha, não adianta investigar testes profundos: a aplicação já não está saudável.
-
----
 
 ## 8. Testes funcionais E2E
 
@@ -387,8 +369,6 @@ expect(items.map((i) => i.name)).toEqual(['Arroz', 'Leite']);
 ```
 
 Isso garante que a UI e o estado persistido estejam sincronizados.
-
----
 
 ## 9. Persistência e localStorage
 
@@ -436,8 +416,6 @@ Lógica:
 
 Usamos `sessionStorage` só como flag de controle do teste.
 
----
-
 ## 10. Drag-and-drop e testes determinísticos
 
 A aplicação implementa drag-and-drop com eventos HTML5:
@@ -467,8 +445,6 @@ Isso torna o teste determinístico e independente de detalhes de animação do n
 ### Lição de QA
 
 Teste automatizado precisa ser estável. Às vezes, simular o evento diretamente é mais confiável do que simular o gesto do usuário — desde que isso ainda represente o comportamento que você quer verificar.
-
----
 
 ## 11. Testes de caracterização
 
@@ -500,8 +476,6 @@ Quando o bug for corrigido:
 2. você atualiza o nome e as expectativas;
 3. o teste passa a verificar o comportamento correto;
 4. o bug report é marcado como corrigido.
-
----
 
 ## 12. Acessibilidade
 
@@ -538,8 +512,6 @@ Contraste depende de fonte externa e renderização. Em um projeto real, você d
 ### Lição
 
 Acessibilidade automatizada pega parte dos problemas. Navegação por teclado, leitura por leitor de tela e contraste com fontes reais exigem revisão humana.
-
----
 
 ## 13. Testes visuais
 
@@ -586,8 +558,6 @@ Evite snapshots de:
 - dados aleatórios;
 - fontes externas não controladas.
 
----
-
 ## 14. Relatórios, trace, screenshot e vídeo
 
 Configuração:
@@ -631,8 +601,6 @@ reporter: [
 - `html`: relatório navegável;
 - `open: 'never'`: não abre navegador automaticamente.
 
----
-
 ## 15. CI com GitHub Actions
 
 Arquivo: `.github/workflows/playwright.yml`.
@@ -668,8 +636,6 @@ Para enviar o relatório mesmo quando os testes falham — justamente quando ele
 
 Automação que só roda na máquina do desenvolvedor tem valor limitado. CI transforma testes em uma barreira de qualidade repetível.
 
----
-
 ## 16. Bug reports
 
 Cada bug em `docs/bug-reports/` segue uma estrutura:
@@ -701,8 +667,6 @@ Um bug pode ter severidade alta e prioridade baixa se afetar um cenário raro, p
 - Onde foi visto?
 - Qual o impacto?
 - Há evidência?
-
----
 
 ## 17. Exercícios propostos
 
@@ -744,8 +708,6 @@ Rode a suíte cinco vezes seguidas. Observe se há flaky tests. Se houver, inves
 
 Adicione um novo CT à matriz para cada exercício acima.
 
----
-
 ## 18. Como explicar este projeto em uma entrevista
 
 Use uma narrativa curta:
@@ -760,8 +722,6 @@ Se perguntarem sobre um detalhe técnico:
 - **CI**: explique `npm ci`, `install --with-deps` e artifact.
 - **Bugs**: explique severidade vs prioridade.
 - **Caracterização**: explique por que um teste “passando” pode documentar um defeito.
-
----
 
 ## Frases para guardar
 

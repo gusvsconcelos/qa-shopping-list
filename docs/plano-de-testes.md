@@ -6,8 +6,6 @@ Definir a estratégia de testes para a aplicação Shopping List, garantindo que
 
 Este plano também serve como material de portfólio: ele mostra que a automação foi antecedida por análise de escopo, risco e priorização.
 
----
-
 ## 2. Contexto da aplicação
 
 A aplicação é uma página web estática em HTML, CSS e JavaScript puro. Ela permite:
@@ -21,8 +19,6 @@ A aplicação é uma página web estática em HTML, CSS e JavaScript puro. Ela p
 - exibir um estado vazio quando não há itens.
 
 Não há backend, autenticação, API ou banco de dados externo. Todo o estado é mantido no navegador.
-
----
 
 ## 3. Escopo
 
@@ -49,8 +45,6 @@ Não há backend, autenticação, API ou banco de dados externo. Todo o estado �
 - Compatibilidade com navegadores antigos ou versões específicas de SO.
 - Internacionalização além de `pt-BR`.
 
----
-
 ## 4. Riscos e priorização
 
 | Risco | Impacto | Probabilidade | Prioridade | Justificativa |
@@ -62,8 +56,6 @@ Não há backend, autenticação, API ou banco de dados externo. Todo o estado �
 | Ordem não persistida | Médio | Média | Média | Drag-and-drop é implementado manualmente |
 | Problemas de acessibilidade | Médio | Alta | Média | ids duplicados e foco sem indicador visual |
 | Mudança visual inesperada | Baixo/Médio | Média | Média | Importante para evolução segura da UI |
-
----
 
 ## 5. Técnicas de teste aplicadas
 
@@ -120,8 +112,6 @@ Projetos configurados:
 - `webkit`;
 - `mobile-chrome`.
 
----
-
 ## 6. Estratégia de dados de teste
 
 Os dados ficam em `tests/fixtures/test-data.ts`:
@@ -140,8 +130,6 @@ O seed é aplicado via `addInitScript`, garantindo que o `localStorage` seja con
 
 Quando o teste precisa validar persistência real após reload, é usado `seedOnce: true`, que evita reaplicar o seed na navegação seguinte.
 
----
-
 ## 7. Critérios de entrada
 
 Antes de executar:
@@ -150,8 +138,6 @@ Antes de executar:
 - navegadores do Playwright instalados;
 - servidor estático disponível (`python3 -m http.server`, iniciado automaticamente pelo Playwright);
 - aplicação em `app/` presente.
-
----
 
 ## 8. Critérios de saída / aceitação
 
@@ -169,8 +155,6 @@ A suíte é considerada aprovada quando:
 - o relatório HTML é gerado;
 - não há testes flaky após repetição local.
 
----
-
 ## 9. Ambientes
 
 | Ambiente | Uso |
@@ -180,8 +164,6 @@ A suíte é considerada aprovada quando:
 | Local — WebKit desktop | Compatibilidade com engine Safari (via CI) |
 | Local — Chromium mobile | Responsividade |
 | GitHub Actions | Execução automatizada em push/PR |
-
----
 
 ## 10. Execução e relatórios
 
@@ -204,8 +186,6 @@ Evidências geradas automaticamente:
 - trace na primeira retry;
 - relatório HTML;
 - artifact no GitHub Actions.
-
----
 
 ## 11. Limitações conhecidas
 

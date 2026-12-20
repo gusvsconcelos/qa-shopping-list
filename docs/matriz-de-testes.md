@@ -2,15 +2,11 @@
 
 Esta matriz conecta funcionalidades, cenários e testes automatizados. Ela ajuda a visualizar a cobertura e a rastreabilidade do plano de testes.
 
----
-
 ## Legenda
 
 - **Prioridade**: Alta, Média, Baixa
 - **Tipo**: Funcional, Smoke, Borda, Persistência, Acessibilidade, Visual, Responsivo
 - **Resultado atual**: Passou / Passou (caracteriza defeito) / Skipped
-
----
 
 ## Matriz por funcionalidade
 
@@ -44,8 +40,6 @@ Esta matriz conecta funcionalidades, cenários e testes automatizados. Ela ajuda
 
 > Cada cenário funcional é executado nos projetos `chromium`, `firefox`, `webkit` e `mobile-chrome`. Os testes visuais são executados apenas em `chromium` desktop.
 
----
-
 ## Cobertura por tipo
 
 | Tipo | Quantidade de cenários | Observação |
@@ -58,8 +52,6 @@ Esta matriz conecta funcionalidades, cenários e testes automatizados. Ela ajuda
 | Acessibilidade | 4 | axe + checagens manuais |
 | Visual | 2 | duas baselines no Chromium |
 
----
-
 ## Rastreabilidade para bug reports
 
 | Bug report | Cenário relacionado | Evidência automatizada |
@@ -70,8 +62,6 @@ Esta matriz conecta funcionalidades, cenários e testes automatizados. Ela ajuda
 | QA-004 — ids duplicados em botões de exclusão | CT-022 | `a11y.spec.ts` |
 | QA-005 — outline removido | Observação manual | CSS `style.css` |
 | QA-006 — Enter não adiciona item | Observação manual/decisão de escopo | Documentado no bug report |
-
----
 
 ## Como usar esta matriz
 
