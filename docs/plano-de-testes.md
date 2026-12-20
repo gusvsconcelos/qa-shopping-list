@@ -1,4 +1,4 @@
-# Plano de Testes — Shopping List QA Portfolio
+# Plano de Testes — QA Shopping List
 
 ## 1. Objetivo
 

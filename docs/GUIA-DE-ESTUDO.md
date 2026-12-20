@@ -1,4 +1,4 @@
-# Guia de Estudo — Shopping List QA Portfolio
+# Guia de Estudo — QA Shopping List
 
 Este documento foi criado para você estudar o projeto e, no futuro, ser capaz de reconstruí-lo sem depender de “vibe coding”.
 

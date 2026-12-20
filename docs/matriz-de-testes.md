@@ -1,4 +1,4 @@
-# Matriz de Testes — Shopping List QA Portfolio
+# Matriz de Testes — QA Shopping List
 
 Esta matriz conecta funcionalidades, cenários e testes automatizados. Ela ajuda a visualizar a cobertura e a rastreabilidade do plano de testes.
 

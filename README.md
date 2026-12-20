@@ -1,4 +1,4 @@
-# Shopping List QA Portfolio
+# QA Shopping List
 
 Projeto de portfólio focado em **Qualidade de Software**, construído a partir de uma aplicação web pequena (uma lista de compras em JavaScript puro) e de uma suíte automatizada com **Playwright**.
 
@@ -114,7 +114,7 @@ O relatório HTML inclui:
 ## Estrutura do projeto
 
 ```text
-shopping-list-qa-portfolio/
+qa-shopping-list/
 ├── app/                              # Cópia da aplicação shopping-list testada
 │   ├── index.html
 │   ├── script.js
