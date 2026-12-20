@@ -6,8 +6,6 @@ A ideia aqui não foi apenas “escrever testes”. Foi montar um projeto que mo
 
 A aplicação testada está em `app/` e foi copiada do projeto original [`shopping-list`](https://github.com/gusvsconcelos/shopping-list.git) apenas como referência. O projeto de testes é independente e pode ser cloneado e executado sozinho.
 
----
-
 ## O que este projeto demonstra
 
 | Área | O que foi feito |
@@ -25,8 +23,6 @@ A aplicação testada está em `app/` e foi copiada do projeto original [`shoppi
 | CI | GitHub Actions rodando a suíte e enviando o relatório como artifact |
 | Documentação de QA | Plano de testes, matriz de cenários, bug reports e guia de estudo |
 
----
-
 ## Resultado da execução local
 
 Na máquina onde o projeto foi desenvolvido, a suíte completa rodou com sucesso nos navegadores com dependências disponíveis:
@@ -43,8 +39,6 @@ O navegador **WebKit** está configurado no `playwright.config.ts` e é executad
 ```bash
 npx playwright test --project=chromium --project=firefox --project=mobile-chrome
 ```
-
----
 
 ## Como executar
 
@@ -109,8 +103,6 @@ O relatório HTML inclui:
 - vídeo em falha;
 - trace quando `trace: 'on-first-retry'` é acionado.
 
----
-
 ## Estrutura do projeto
 
 ```text
@@ -153,8 +145,6 @@ qa-shopping-list/
 └── README.md
 ```
 
----
-
 ## Estratégia de testes em resumo
 
 A aplicação é pequena, mas possui comportamentos que são ótimos para demonstrar pensamento de QA:
@@ -185,8 +175,6 @@ A aplicação é pequena, mas possui comportamentos que são ótimos para demons
 - **Teste multi-browser e mobile**: verifica consistência entre motores e viewports.
 - **Teste de persistência**: cobre o ciclo DOM → storage → reload → DOM.
 
----
-
 ## Page Object usado no projeto
 
 O arquivo `tests/pages/shopping-list.page.ts` concentra os seletores e ações da aplicação:
@@ -202,8 +190,6 @@ O arquivo `tests/pages/shopping-list.page.ts` concentra os seletores e ações d
 - `dragCard(source, target)`: dispara eventos HTML5 de drag-and-drop de forma determinística.
 
 Esse padrão deixa os testes mais legíveis e reduz duplicação de seletores.
-
----
 
 ## Decisões interessantes tomadas
 
@@ -223,8 +209,6 @@ Alguns testes verificam o comportamento **atual**, mesmo ele sendo problemático
 
 Os testes com axe desabilitam a regra `color-contrast` porque a fonte importada do Google Fonts pode variar entre execuções. Mesmo assim, o projeto registra a observação de contraste em documentação, mostrando que automação não substitui análise manual.
 
----
-
 ## Defeitos encontrados
 
 Os detalhes completos estão em `docs/bug-reports/`. Resumo:
@@ -235,8 +219,6 @@ Os detalhes completos estão em `docs/bug-reports/`. Resumo:
 4. **QA-004** — Botões de exclusão usam o mesmo `id` (`delete-item`).
 5. **QA-005** — `outline: none` remove o indicador visual de foco dos inputs e botões.
 6. **QA-006** — Pressionar `Enter` nos campos não adiciona o item.
-
----
 
 ## CI
 
@@ -250,8 +232,6 @@ O workflow `.github/workflows/playwright.yml`:
 6. envia `playwright-report/` como artifact mesmo se o job falhar.
 
 Isso mostra que a suíte não é só local: ela pode funcionar como porta de qualidade em um pipeline.
-
----
 
 ## Para quem vai avaliar este projeto
 
