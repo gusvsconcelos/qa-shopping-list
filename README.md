@@ -255,6 +255,4 @@ Isso mostra que a suíte não é só local: ela pode funcionar como porta de qua
 
 ## Para quem vai avaliar este projeto
 
-Se você está olhando este repositório como recrutador ou avaliador, o ponto principal é: **a automação é apenas a camada visível**. Por trás dela existe uma estratégia documentada, decisões sobre estabilidade de testes, registro de defeitos e uma preocupação real com acessibilidade e CI.
-
 Se você é QA e quer estudar o projeto, comece pelo `docs/GUIA-DE-ESTUDO.md`. Ele explica não só o código, mas os conceitos usados em cada parte.
