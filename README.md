@@ -4,7 +4,7 @@ Projeto de portfólio focado em **Qualidade de Software**, construído a partir 
 
 A ideia aqui não foi apenas “escrever testes”. Foi montar um projeto que mostra, de ponta a ponta, como um QA pensa: análise de risco, desenho de cenários, automação, documentação, execução em múltiplos navegadores, relatórios, integração contínua e registro de defeitos encontrados.
 
-A aplicação testada está em `app/` e foi copiada do projeto original `shopping-list` apenas como referência. O projeto de testes é independente e pode ser cloneado e executado sozinho.
+A aplicação testada está em `app/` e foi copiada do projeto original [`shopping-list`](https://github.com/gusvsconcelos/shopping-list.git) apenas como referência. O projeto de testes é independente e pode ser cloneado e executado sozinho.
 
 ---
 
